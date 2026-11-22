@@ -15,6 +15,14 @@ export const software: Software[] = [
     github: "https://github.com/Modelscape/modelscape",
   },
   {
+    name: "Tracegram",
+    description:
+      "A grammar of agent processes, with declarative views compiled to Vega.",
+    logo: "/images/logos/tracegram.svg",
+    website: "https://sjoerdvink99.github.io/tracegram/",
+    github: "https://github.com/sjoerdvink99/tracegram",
+  },
+  {
     name: "GraphPolaris",
     description:
       "Visual analytics platform for exploring and querying graph data.",

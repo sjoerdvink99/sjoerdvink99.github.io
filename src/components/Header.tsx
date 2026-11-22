@@ -28,17 +28,17 @@ const BUTTONS = [
 
 export default function Header() {
   return (
-    <header className="flex flex-col items-center gap-4 py-8 sm:flex-row sm:items-center sm:gap-8 md:py-12">
+    <header className="grid grid-cols-[auto_1fr] items-center gap-x-4 gap-y-4 py-8 sm:gap-x-8 sm:gap-y-0 md:py-12">
       <Image
         src="/images/sjoerd.jpg"
         width={160}
         height={160}
-        className="h-32 w-32 shrink-0 rounded-full object-cover md:h-40 md:w-40"
+        className="h-24 w-24 shrink-0 object-cover sm:row-span-2 sm:h-32 sm:w-32 md:h-40 md:w-40"
         alt="Portrait of Sjoerd Vink"
         priority
       />
-      <div className="flex flex-col text-center sm:text-left">
-        <h1 className="text-3xl font-light tracking-tight md:text-4xl">
+      <div className="min-w-0 sm:self-end">
+        <h1 className="text-2xl font-light tracking-tight sm:text-3xl md:text-4xl">
           Sjoerd Vink{" "}
           <span className="align-middle text-base font-light text-gray-500">
             /ʃuːrt/
@@ -48,10 +48,10 @@ export default function Header() {
           PhD Candidate in Computer Science
           <br />
           Utrecht University &amp; Tufts University
-          <br />
-          sjoerdvink@icloud.com
         </p>
-        <div className="mt-3 flex flex-wrap justify-center gap-2 sm:justify-start">
+      </div>
+      <div className="col-span-2 sm:col-span-1 sm:col-start-2 sm:self-start">
+        <div className="flex flex-wrap gap-2 sm:mt-3">
           {BUTTONS.map((button) => (
             <a
               key={button.label}
@@ -64,7 +64,7 @@ export default function Header() {
             </a>
           ))}
         </div>
-        <div className="mt-4 flex justify-center gap-2 sm:justify-start">
+        <div className="mt-4 flex gap-2">
           {SOCIALS.map((social) => (
             <a
               key={social.label}

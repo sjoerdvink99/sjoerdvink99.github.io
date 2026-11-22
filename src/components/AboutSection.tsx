@@ -17,8 +17,10 @@ export default function AboutSection() {
       className="scroll-mt-20 space-y-4 border-b-2 border-gray-200 py-10 leading-relaxed"
     >
       <p>
-        Hi! I&apos;m a PhD candidate in Computer Science at{" "}
-        <ExternalLink href="https://www.uu.nl/en/">Utrecht University</ExternalLink>
+        I&apos;m a PhD candidate in Computer Science at{" "}
+        <ExternalLink href="https://www.uu.nl/en/">
+          Utrecht University
+        </ExternalLink>
         , co-advised by{" "}
         <ExternalLink href="https://mbehrisch.github.io/">
           Michael Behrisch
@@ -44,16 +46,8 @@ export default function AboutSection() {
         communicated between people and models. My work focuses on designing
         representations that make this exchange more structured, interpretable,
         and actionable, enabling people to work with AI systems with greater
-        control and precision.
-      </p>
-      <p>
-        My research combines interaction design, formal modeling, and systems
-        development. I design and build interactive systems that use structured
-        representations to support reasoning, communication, and coordination
-        between humans and AI models. Across domains such as AI and data
-        analysis, I investigate how these representations can serve as a
-        foundation for systems in which people and models can communicate,
-        inspect, and refine complex information together.
+        control and precision. My research combines interaction design, formal
+        modeling, and systems development.
       </p>
       <p>
         Outside of research, I enjoy seeking out adventures and exploring the

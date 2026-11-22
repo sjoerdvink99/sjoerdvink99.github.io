@@ -61,7 +61,7 @@ export default async function PublicationPage({
   const authors = splitAuthors(pub.authors);
 
   return (
-    <SubpageLayout showNavbar={false}>
+    <SubpageLayout>
       <article className="py-10">
         <Link
           href="/#publications"

@@ -1,5 +1,4 @@
 import type { Config } from "tailwindcss";
-import typography from "@tailwindcss/typography";
 import defaultTheme from "tailwindcss/defaultTheme";
 
 const config: Config = {
@@ -14,7 +13,6 @@ const config: Config = {
       },
     },
   },
-  plugins: [typography],
 };
 
 export default config;
